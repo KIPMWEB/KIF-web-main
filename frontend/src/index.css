@@ -1,0 +1,738 @@
+html {
+  scroll-behavior: smooth;
+}
+/*-----------------------------------------------------*/
+/* Apply background color globally */
+body, 
+#main,  /* assuming you use this class for sections */
+.ad-container,
+.container-sale,
+.pricing-container,
+.bgfix 
+{
+background-image: radial-gradient(circle farthest-corner at 10% 20%, #030e37 20%,rgb(213, 109, 12) 90%); 
+}
+
+
+body, 
+p, 
+span, 
+a, 
+li, 
+h1, h2, h3, h4, h5, h6, 
+button,
+label {
+  font-weight: bold !important;
+  font-family:sans-serif;
+  
+
+}
+.business-bg-section {
+  background-image: radial-gradient(circle farthest-corner at 10% 20%, #030e37 20%, rgb(213, 109, 12) 90%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 4rem 2rem;
+}
+
+/* Add border and animation on images */
+.image-container img,
+.bg-vid,
+.blog-image {
+  border: none; /* Remove the solid border */
+  border-radius: 10px;
+  /* Fade (gradient) border effect using box-shadow */
+  box-shadow:
+    0 0 0 8px rgba(3,14,55,0.08), /* soft outer glow for fade effect */
+    0 6px 30px rgba(3,14,55,0.18); /* optional drop shadow for depth */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+/* Animation on hover */
+.image-container img:hover,
+.blog-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px 5px rgba(212, 0, 0, 0.7); /* subtle red glow */
+  border-color: #00aad4;
+}
+
+@keyframes fadeInSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apply to image container or sections */
+.image-container,
+.text-section,
+.blog-container {
+  animation: fadeInSlideUp 1s ease forwards;
+}
+
+/*-------------------------------------------------------*/
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+  overflow-x: hidden;
+  height: 100%;
+  width: 100%;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.nav {
+  
+  background-image: radial-gradient(circle farthest-corner at 10% 20%, #030e37 20%, rgb(213, 109, 12) 90%);
+}
+
+
+#main {
+  position: relative;
+}
+
+#page1 {
+  height: 100vh;
+  width: 100%;
+  padding-top: 0;
+  margin-top: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  z-index: 10;
+  overflow: hidden; /* Ensure overflow is hidden to contain the video */
+}
+
+#page1 .bg-vid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#page1 h1::before {
+  
+  color: #030021;
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 0; 
+  letter-spacing: 3px;
+  background: linear-gradient(135deg, hsl(33, 100%, 50%) 10%, #030225 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+}
+
+#page1 h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 20px;
+  text-decoration: underline;
+}
+
+#page1 p {
+  margin-left: 3rem;
+  font-weight: 500;
+  width: 80%;
+  font-size: '1.2rem';
+
+}
+.bg-video-container {
+  position: relative;
+  background-color:#c5580a;
+}
+
+.bg-vid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#page1 .content {
+  position: relative;
+  z-index: 1;
+  color: #030e37; /* Add color for content */
+}
+
+.video-heading{
+  
+  color: #030e37;
+}
+
+/***************     Sale Css *************/
+
+.ad-container {
+  background-color:#c5580a;
+  margin-top: 5rem;
+  padding-top: 2rem;
+  display: flex;
+  width: 100%;
+  height: 70vh; /* Adjust height as needed */
+}
+
+.text-section {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-right: 3rem;
+  font-size: '1.1rem';
+  font-family: monospace;
+}
+
+.text-subsection h6 {
+ 
+  color: #ca6f08;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+  font-family: monospace;
+}
+
+.text-subsection h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #984c04;
+  background: linear-gradient(135deg, hsl(33, 100%, 50%) 10%, #030225 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+}
+
+.text-subsection p {
+  color: #d0d4da;
+  margin-bottom: 30px;
+  font-size: '1.1rem';
+}
+
+.join-button {
+  background-image: radial-gradient(circle farthest-corner at 10% 20%, rgb(7, 5, 86) 0%, rgb(213, 109, 12) 90%);
+  border: 2px solid rgb(17, 5, 79); /* thicker navy blue border */
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 12px; /* rounded corners */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3), inset 0 -3px 5px rgba(255, 255, 255, 0.3); /* 3D effect */
+  transition: box-shadow 0.3s ease;
+}
+
+.join-button:hover {
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.45), inset 0 -5px 7px rgba(255, 255, 255, 0.4);
+}
+
+
+.image-section {
+ 
+  flex: 1;
+  position: relative;
+  background: url('../assets/4_Reception.jpg') no-repeat center center;
+  background-size: cover;
+  
+}
+
+/***************     3rdcomponent Css ************/
+
+.container-sale {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 0;
+  padding-top: 50px;
+  padding-bottom: 20px;
+  padding-right: 20px;
+}
+
+.image-container {
+  margin-right: 50px;
+  margin-left: 20px;
+  flex: 1;
+  max-width: 60%;
+  max-height: 90%;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.content {
+  flex: 1;
+  max-width: 50%;
+  padding: 50px;
+}
+
+.content h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #03052c;
+  text-decoration: underline;
+}
+.h2-heading{
+  text-align: left;
+  color: #030021;
+    text-decoration: underline;
+}
+.content p {
+  
+  color: #d0d4da;
+  margin-bottom: 20px;
+  font-size: '1.1rem';
+
+}
+
+.content ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.content li {
+  
+  margin-bottom: 5px;
+  font-size: '1.1rem';
+  color: #d0d4da;
+}
+
+/* App.css */
+
+/*** *******  Pricing card ***********/
+/* PricingPlans.css */
+.pricing-container {font-family:monospace;
+  height: auto;
+  min-height: 100vh;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.pricing-container h2 {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  font-size: 28px;
+  margin-bottom: 2rem;
+  color: #984c04;
+}
+
+.pricing-plans {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* Allow wrapping for smaller screens */
+  margin-bottom: 30px;
+}
+
+.pricing-plan {
+  background-color: #fff;
+  padding: 20px;
+  margin: 10px; /* Adjusted for uniformity */
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  min-height: 450px;
+  max-width: 350px;
+  width: 100%;
+}
+
+.pricing-plan h3, .price, .period {
+  color: #984c04; /* Ensuring readability */
+}
+
+.features {
+  list-style-type: none;
+  padding: 0;
+  margin-bottom: 30px; /* Reduced bottom margin for better space management */
+}
+
+.get-now-btn {
+  padding: 10px 20px;
+  background-color: #000;
+  color: #d0d4da;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+}
+
+.highlighted {
+  background-color: #fff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2); /* Stronger shadow for emphasis */
+}
+
+.highlighted .get-now-btn {
+  background-color: #ffc107;
+  color: #000;
+}
+
+@media (max-width: 1024px) {
+  .pricing-container h2 {
+    font-size: 24px; /* Smaller font for smaller screens */
+  }
+
+  .pricing-plans {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pricing-plan {
+    width: 90%; /* Full width for mobile visibility */
+  }
+}
+
+@media (max-width: 600px) {
+  .pricing-plan {
+    min-height: auto; /* More flexible height */
+    padding: 15px;
+  }
+
+  .pricing-plan h3 {
+    font-size: 18px;
+  }
+
+  .price {
+    font-size: 24px;
+  }
+
+  .period, .features li {
+    font-size: 14px;
+    font-size: '1.1rem';
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+
+  .get-now-btn, .view-all-link {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 800px) {
+  .content-container > * {
+    width: 100%; /* Full width for single column layout */
+  }
+
+  .left-content, .right-content {
+    padding: 15px;
+    display: block;
+  }
+
+  .left-content > {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+
+/**********  features with orange icon   ***********/
+
+/******** contact us     ***********/
+
+/* Add responsive CSS for contact container */
+
+@media screen and (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    height: auto;
+    margin-top: 2rem;
+  }
+
+  .contact-text-section {
+    margin-right: 0;
+  }
+
+  .contact-info {
+    justify-content: flex-start;
+  }
+
+  .info-item {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Add this media query for smaller screens */
+@media (max-width: 768px) {
+  /* Adjustments for smaller screens */
+  #page1 h1 {
+    font-size: 12vw;
+  }
+
+  #page1 p {
+    font-size: 4vw;
+    width: 80%;
+  }
+
+  .ad-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .text-section {
+    order: 2;
+  }
+
+  .image-section {
+    order: 1;
+    height: 300px;
+  }
+
+  .offer {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -3rem;
+  }
+
+  .container-sale {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .image-container {
+    margin-right: 0;
+    max-width: 100%;
+  }
+
+  .content {
+    max-width: 100%;
+  }
+
+  
+
+  #cards-container {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+  }
+
+  .service {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Adjustments for very small screens */
+  #page1 h1 {
+    font-size: 16vw;
+  }
+
+  #page1 h2 {
+    font-size: 24px;
+  }
+
+  .text-subsection h1 {
+    font-size: 1.5em;
+  }
+
+  .offer {
+    padding: 30px;
+  }
+
+  .offer span {
+    font-size: 0.8em;
+  }
+
+  #green-div h4 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+
+  
+}
+
+body {
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Adjustments for smaller screens */
+@media (max-width: 768px) {
+  .ad-container,
+  .container-sale,
+  #green-div {
+    padding: 20px;
+  }
+
+  .text-subsection h6 {
+    font-size: 14px;
+  }
+
+  .join-button {
+    font-size: 14px;
+  }
+
+  .content h2 {
+    font-size: 20px;
+  }
+
+  .content p,
+  .content li {
+    font-size: 14px;
+  }
+
+  #green-div h4 {
+    font-size: 18px;
+  }
+ 
+}
+
+/* Adjustments for very small screens */
+@media (max-width: 480px) {
+  .ad-container,
+  .container-sale,
+  #green-div {
+    padding: 10px;
+  }
+
+  .text-subsection h1 {
+    font-size: 1.2em;
+  }
+
+  .text-subsection p {
+    font-size: 14px;
+  }
+
+  .join-button {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .content h2 {
+    font-size: 18px;
+  }
+
+  .content p,
+  .content li {
+    font-size: 14px;
+  }
+
+  #green-div h4 {
+    font-size: 16px;
+  } 
+}
+/* Add responsive CSS */
+@media screen and (max-width: 768px) {
+  .ad-container {
+    flex-direction: column-reverse;
+    height: auto;
+    margin-top: 2rem;
+  }
+
+  .text-section {
+    margin-right: 0;
+  }
+
+  .offer {
+    left: auto;
+    bottom: auto;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .offer span {
+    font-size: 0.8em;
+  }
+
+  .mission-section,
+  .vision-section {
+    margin: 20px 0;
+  }
+}
+
+/* blog.css */
+
+/* Blog container styles */
+.blog-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px auto;
+  padding: 20px;
+  padding-bottom: 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  background-color: #080612;
+  max-width: 900px;
+}
+
+/* Blog title styles */
+.blog-title {
+  padding-top: 0;
+  font-size: 2rem;
+  text-align: center;
+  margin: 20px 0;
+  color: #984c04; /* Bright yellow for the title */
+}
+
+/* Blog body styles */
+.blog-body {
+  font-size: 1rem;
+  text-align: justify;
+  margin: 20px 0;
+  padding: 0 20px;
+  color: #030e37; /* Light gray for the text */
+  line-height: 1.6;
+  max-width: 800px;
+}
+
+/* Blog image styles */
+.blog-image {
+  width: 100%;
+  height: auto; /* Ensures the image maintains its aspect ratio */
+  border-radius: 10px;
+  max-width: 800px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add shadow to the image */
+}
+
+/* Responsive styles */
+@media (min-width: 768px) {
+  .blog-title {
+    font-size: 2.5rem;
+    margin: 30px 0;
+  }
+
+  .blog-body {
+    font-size: 1.2rem;
+    padding: 0 40px;
+  }
+}
+
+/* Small screens */
+@media (max-width: 767px) {
+  .blog-container {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .blog-title {
+    font-size: 1.8rem;
+  }
+
+  .blog-body {
+    font-size: 1rem;
+    padding: 0 15px;
+  }
+
+  .blog-image {
+    margin-bottom: 15px;
+  }
+  
+}

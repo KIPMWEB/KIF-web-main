@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "locomotive": "file:frontend"
+  }
+}

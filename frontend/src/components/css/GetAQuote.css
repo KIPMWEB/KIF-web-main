@@ -1,0 +1,89 @@
+/* General styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #080612;
+  overflow-x: hidden;
+}
+.main{
+     width: 100vw;
+    min-height: 100vh;
+
+}
+.Get-a-quote {
+   
+    margin: 2rem auto;
+    padding: 20px;   
+  background-image: radial-gradient(circle farthest-corner at 10% 20%, rgb(7, 5, 86) 0%, rgb(213, 109, 12) 90%);
+    border: 5px solid #030333;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100vw;
+    min-height: 100vh;
+  }
+  
+  .header {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  .Get-a-quote h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+  }
+  
+  p {
+    color: #fff;
+  }
+  
+  .inputBox {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #080612;
+    border-radius: 5px;
+    box-sizing: border-box;
+  }
+  
+  .inputBox:focus {
+    border-color: #d40000;
+    outline: none;
+  }
+  
+  .appButton {
+    width: 100%;
+    padding: 10px;
+    margin: 20px 0;
+    background-image: radial-gradient(circle farthest-corner at 10% 20%, rgb(18, 7, 57) 0%, rgb(186, 104, 4) 90%);
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .appButton:hover {
+    background-image: radial-gradient(circle farthest-corner at 10% 20%, rgba(90, 92, 106, 1) 0%, rgba(32, 45, 58, 1) 81.3%);
+  }
+  
+  .error {
+    color: #d40000;
+    font-size: 12px;
+    margin: 5px 0;
+  }
+  
+  .response {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #28a745;
+  }
+  
+  /* Media queries for larger screens */
+  @media (min-width: 768px) {
+    .Get-a-quote {
+      max-width: 600px;
+      margin: 5rem auto;
+    }
+  }

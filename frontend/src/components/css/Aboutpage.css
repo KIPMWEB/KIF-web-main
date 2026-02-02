@@ -1,0 +1,517 @@
+/* Enhanced About Page Styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #080612;
+  overflow-x: hidden;
+}
+
+.about-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  overflow-y: auto;
+  background-image: radial-gradient(circle farthest-corner at 10% 20%, #030e37 20%,rgb(213, 109, 12) 90%);
+ 
+  position: relative;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+.about-page::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 205, 0, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 60px 20px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.header-content h1 {
+  color: #fff;
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 0; 
+  letter-spacing: 3px;
+  background: linear-gradient(135deg, hsl(33, 100%, 50%) 10%, #030225 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+}
+
+.header-decoration {
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, #FFCD00, #fff);
+  margin: 20px auto;
+  border-radius: 2px;
+  position: relative;
+}
+
+.header-decoration::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  background: #FFCD00;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(255, 205, 0, 0.5);
+}
+
+/* Section Badge */
+.section-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #FFCD00, #ffd700);
+  color: #080612;
+  padding: 8px 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(255, 205, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.section-badge::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+/* Container Styles */
+.about-container,
+.vision-container,
+.mission-container {
+  background: transparent;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Larger screens (desktops) */
+@media (min-width: 768px) {
+  .about-container,
+  .vision-container,
+  .mission-container {
+    flex-direction: row;
+    min-height: 70vh;
+  }
+}
+
+/* Text Sections */
+.about-text-section,
+.vision-text-section,
+.mission-text-section {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  margin: 20px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.about-text-section:hover,
+.vision-text-section:hover,
+.mission-text-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 205, 0, 0.3);
+}
+
+.about-text-section::before,
+.vision-text-section::before,
+.mission-text-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, #FFCD00, transparent, #FFCD00);
+  animation: glow 3s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  0% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+/* Text Highlight */
+.text-highlight {
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(90deg, #FFCD00, #fff);
+  margin: 15px 0;
+  border-radius: 2px;
+}
+
+/* Headings */
+.about-text-subsection h6,
+.vision-text-subsection h6,
+.mission-text-subsection h6 {
+  color: #FFCD00;
+  margin-bottom: 15px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.vision-text-subsection h1,
+.mission-text-subsection h1,
+.about-text-subsection h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  text-align: left;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #fff 0%, #ccc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Paragraphs */
+.about-text-subsection p,
+.vision-text-subsection p,
+.mission-text-subsection p {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 30px;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+/* Image Sections */
+.about-image-section,
+.vision-image-section,
+.mission-image-section {
+  flex: 1;
+  position: relative;
+  background-size: cover;
+  min-height: 400px;
+  background-position: center;
+  border-radius: 20px;
+  margin: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Image Overlays */
+.image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, 
+    rgba(8, 6, 18, 0.7) 0%, 
+    rgba(255, 205, 0, 0.1) 50%, 
+    rgba(8, 6, 18, 0.8) 100%);
+  transition: all 0.3s ease;
+}
+
+.about-image-section:hover .image-overlay,
+.vision-image-section:hover .image-overlay,
+.mission-image-section:hover .image-overlay {
+  background: linear-gradient(135deg, 
+    rgba(8, 6, 18, 0.5) 0%, 
+    rgba(255, 205, 0, 0.2) 50%, 
+    rgba(8, 6, 18, 0.6) 100%);
+}
+
+/* Background images for different sections */
+.about-image-section {
+  background: url('/images/aboutUs-1.jpg') no-repeat center center;
+   background-size: cover;
+}
+
+.vision-image-section {
+  background: url('/images/aboutUs-2.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+.mission-image-section {
+  background: url('/images/aboutUs-3.jpg') no-repeat center center;
+  background-size: cover;
+}
+
+/* Directors Section */
+.directors-section {
+  text-align: center;
+  padding: 80px 40px;
+  background: transparent;
+  position: relative;
+  z-index: 1;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.directors-header {
+  margin-bottom: 60px;
+}
+
+.section-divider {
+  width: 150px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #FFCD00, transparent);
+  margin: 30px auto;
+  border-radius: 2px;
+}
+
+.director-item {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 80px;
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 25px;
+  padding: 40px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.director-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 205, 0, 0.3);
+}
+/* Remove underline (text-decoration) from all elements in .director-info */
+.director-info, .director-info *, .director-info p, .director-info span, .director-info strong {
+    text-decoration: none !important;
+}
+
+/* If you use links (a tags) inside director-info and don't want underline: */
+.director-info a {
+    text-decoration: none !important;
+}
+
+
+.director-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 205, 0, 0.05), transparent);
+  transition: all 0.5s ease;
+}
+
+.director-item:hover::before {
+  left: 100%;
+}
+
+/* Larger screens (desktops) */
+@media (min-width: 768px) {
+  .director-item.image-left {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .director-item.image-right {
+    flex-direction: row-reverse;
+    text-align: left;
+  }
+}
+
+/* Director Images */
+.director-image-container {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.director-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(255, 205, 0, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.director-image:hover {
+  transform: scale(1.05);
+  border-color: #FFCD00;
+  box-shadow: 0 0 30px rgba(255, 205, 0, 0.5);
+}
+
+.image-border {
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  width: calc(100% + 16px);
+  height: calc(100% + 16px);
+  border-radius: 50%;
+  background: linear-gradient(45deg, #FFCD00, transparent, #FFCD00);
+  z-index: 1;
+  opacity: 0.7;
+  animation: rotate 6s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Larger screens (desktops) */
+@media (min-width: 768px) {
+  .director-image-container {
+    margin: 0 40px;
+    margin-bottom: 0;
+  }
+}
+
+/* Director Info */
+.director-info {
+  flex: 1;
+  text-align: center;
+}
+
+.director-info h3 {
+  color: #FFCD00;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.director-title-line {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, #FFCD00, #fff);
+  margin: 15px auto;
+  border-radius: 1px;
+}
+
+/* Larger screens (desktops) */
+@media (min-width: 768px) {
+  .director-info {
+    text-align: left;
+  }
+  
+  .director-title-line {
+    margin: 15px 0;
+  }
+}
+
+.director-info p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.8;
+  font-size: 1.05rem;
+  text-align: justify;
+}
+
+.dicr {
+  font-weight: 700;
+  color: #fff;
+  font-size: 3rem;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #fff 0%, #FFCD00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Responsive Design */
+@media (max-width: 767px) {
+  .header-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .about-text-section,
+  .vision-text-section,
+  .mission-text-section {
+    margin: 10px;
+    padding: 30px 20px;
+  }
+  
+  .about-image-section,
+  .vision-image-section,
+  .mission-image-section {
+    min-height: 250px;
+    margin: 10px;
+  }
+  
+  .director-item {
+    padding: 30px 20px;
+    margin-bottom: 40px;
+  }
+  
+  .director-image {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .directors-section {
+    padding: 60px 20px;
+  }
+  
+  .dicr {
+    font-size: 2.2rem;
+  }
+}
+
+/* Ultra-wide screens */
+@media (min-width: 1600px) {
+  .about-container,
+  .vision-container,
+  .mission-container {
+    max-width: 1600px;
+  }
+  
+  .directors-section {
+    max-width: 1600px;
+  }
+}

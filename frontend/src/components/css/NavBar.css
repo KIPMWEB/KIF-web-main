@@ -1,0 +1,67 @@
+.navbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between; /* Logo left, menu right */
+  padding: 1rem 2rem;
+  background-color: #030e37;
+  border-bottom: 4px solid #e2730b;
+  box-shadow: 0 6px 18px -6px rgba(197,88,10,0.15);
+}
+
+.logo-img {
+  max-height: 80px;
+  max-width: 100px;
+  display: block;
+  
+
+}
+
+.navbar .logo-img {
+  margin-right: 150px; /* Adjust as needed for your preferred spacing */
+}
+
+@keyframes logoFadeInSlide {
+  0% {
+    opacity: 0;
+    transform: scale(0.95) translateY(-25px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+/* Make menu font bold and larger */
+.navbar .nav-link {
+  color: #d0d4da;   
+  font-weight: bold;
+  font-size: 1.1rem; /* Slightly bigger, adjust as desired */
+}
+/* Zoom out effect on menu links hover */
+.navbar .nav-link:hover {
+  color: #e2730b;           /* Highlight color */
+  text-decoration: underline; /* Underline on hover */
+  transform: scale(1.1);         /* Slight zoom out when hovered */
+  transition: color 0.3s ease, text-decoration 0.3s ease, transform 0.3s ease; /* Smooth transition */
+}
+/* Space between each menu item */
+.navbar .nav-link {
+  margin-right: 5px; /* Adjust the value for more or less space */
+}
+
+
+/* Navigation menu section */
+.nav-menu 
+{
+  display:flex ;
+  gap: 2rem;  /* general space between menu items */
+}
+
+/* Responsive: Stack vertically on small screens */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+}

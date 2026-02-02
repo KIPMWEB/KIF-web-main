@@ -1,0 +1,344 @@
+.contact-container {
+   background-image: radial-gradient(circle farthest-corner at 10% 20%, #030e37 20%,rgb(213, 109, 12) 90%);
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Add subtle animated background pattern */
+.contact-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(74, 144, 226, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(138, 43, 226, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(30, 144, 255, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Ensure content is above the background pattern */
+.contact-container > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Larger screens (desktops) */
+@media (min-width: 768px) {
+  .contact-container {
+    flex-direction: row;
+    height: 75vh;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
+
+.contact-text-section {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: transparent;
+  margin-right: 0;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  margin: 20px;
+}
+
+/* Larger screens (desktops) */
+@media (min-width: 768px) {
+  .contact-text-section {
+    margin-right: 3rem;
+    margin-left: 2rem;
+  }
+}
+
+.contact-text-subsection h6 {
+  color: #e2e8f0;
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #4a90e2, #8a2be2);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% 200%;
+  animation: gradient-shift 3s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.contact-text-subsection h1 {
+  font-size: 2.5em;
+  margin-bottom: 25px;
+  color: #ffffff;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.contact-text-subsection p {
+  color: #cbd5e0;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  font-weight: 300;
+}
+
+.contact-image-section {
+  flex: 1;
+  position: relative;
+  background: url('../../assets/Design inspiration-pana.png') no-repeat center center;
+  background-size: cover;
+  min-height: 350px;
+  border-radius: 20px;
+  margin: 20px;
+  overflow: hidden;
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Add a subtle overlay to the image */
+.contact-image-section::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(74, 144, 226, 0.1), rgba(138, 43, 226, 0.1));
+  pointer-events: none;
+}
+
+/* Adjust background image for smaller screens */
+@media (max-width: 767px) {
+  .contact-image-section {
+    min-height: 250px;
+    margin: 10px;
+  }
+  
+  .contact-text-section {
+    margin: 10px;
+    padding: 30px;
+  }
+}
+
+.contact-info {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 15px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  min-width: 280px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.info-item:hover {
+  background: rgba(74, 144, 226, 0.15);
+  border-color: rgba(74, 144, 226, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(74, 144, 226, 0.2);
+}
+
+.info-item i {
+  font-size: 1.8rem;
+  margin-right: 15px;
+  color: #4a90e2;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.info-item p {
+  font-size: 1rem;
+  color: #e2e8f0;
+  margin: 0;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+/* Responsive adjustments for contact info */
+@media (max-width: 767px) {
+  .contact-info {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .info-item {
+    min-width: unset;
+    width: 100%;
+  }
+}
+
+iframe {
+  margin-top: 3rem;
+  width: 100%;
+  height: 300px;
+  border-radius: 15px;
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    0 0 0 1px rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+iframe:hover {
+  box-shadow: 
+    0 32px 64px -12px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(74, 144, 226, 0.3);
+}
+
+/* Adjust iframe for larger screens */
+@media (min-width: 768px) {
+  iframe {
+    height: 450px;
+    margin-top: 4rem;
+  }
+}
+
+/* Add some subtle animations for better user experience */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.contact-image-section {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Enhanced header styling */
+.header h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #4a90e2, #8a2be2, #1e90ff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  letter-spacing: -1px;
+}
+
+@media (max-width: 767px) {
+  .header h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Add subtle pulse animation to contact items */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.8; }
+}
+
+.info-item i {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+/* --- FORMBOLD INTEGRATION STYLES (Appended) --- */
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.05); /* Matching info-item background */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(74, 144, 226, 0.5);
+  box-shadow: 0 0 15px rgba(74, 144, 226, 0.2);
+}
+
+.contact-form input::placeholder, 
+.contact-form textarea::placeholder {
+  color: #a0aec0;
+}
+
+.submit-btn {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #4a90e2, #8a2be2); /* Matching h6 gradient */
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  width: fit-content;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(74, 144, 226, 0.3);
+  filter: brightness(1.1);
+}
+
+.submission-status {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #4a90e2;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 767px) {
+  .submit-btn {
+    width: 100%;
+  }
+}
